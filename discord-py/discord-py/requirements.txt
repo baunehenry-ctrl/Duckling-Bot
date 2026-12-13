@@ -1,0 +1,5 @@
+discord.py>=2.4,<3
+python-dotenv>=1.0,<2
+
+# Optional, for the /restart command in main.py:
+# sillydev
