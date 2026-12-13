@@ -3,7 +3,7 @@
 A small Discord bot in Python with a `/ping` slash command, ready to host for free on
 [Silly Development](https://sillydev.co.uk).
 
-[![Deploy to Silly Development](https://sillydev.co.uk/deploy/button.svg)](https://sillydev.co.uk/deploy?repository=https://github.com/YOUR-NAME/YOUR-REPO&runtime=python)
+[![Deploy to Silly Development](https://sillydev.co.uk/deploy/button.svg)](https://sillydev.co.uk/deploy?repository=https://github.com/baunehenry/Duckling-Bot&runtime=python)
 
 After you push this to your own GitHub repository, replace `YOUR-NAME/YOUR-REPO` in the link
 above with it. The button then opens Silly Development with your repository filled in: pick a
